@@ -1,0 +1,57 @@
+# 敏感配置文件
+config.py
+*.log
+
+# Python 缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 输出数据文件
+*.csv
+*.json
+*.txt
+!README.md
+!文件清单.txt
+
+# IDE 文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 测试文件
+test_output*
+backup_*
+complete_*
+emails_only_*
+FINAL_*
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# 分发/打包文件
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
